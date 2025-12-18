@@ -1,1 +1,4 @@
 hello();
+
+
+const hello = "hai";
